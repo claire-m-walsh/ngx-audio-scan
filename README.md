@@ -1,0 +1,1 @@
+Scans nginx access logs matched by a directory glob in constant memory, extracting audio asset requests as plain text lines.
